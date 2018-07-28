@@ -67,4 +67,4 @@ Once it is finished, you'll get a directory 'site' containing all necessary file
 The generated instance of MGAviewer can also be hosted on a web server. Because no server-side scripting is required, all files are static so can be hosted at any URL accessible by web users.
 
 == References ==
-# Zhengwei Zhu, Beifang Niu, Jing Chen, Sitao Wu, Shulei Sun and Weizhong Li. MGAviewer: A desktop visualization tool for analysis of metagenomics alignment data. Bioinformatics (2012) doi: 10.1093/bioinformatics/bts567 [[http://bioinformatics.oxfordjournals.org/cgi/content/abstract/bts567|PDF]]
+# Zhengwei Zhu, Beifang Niu, Jing Chen, Sitao Wu, Shulei Sun and Weizhong Li. MGAviewer: A desktop visualization tool for analysis of metagenomics alignment data. Bioinformatics (2012) doi: 10.1093/bioinformatics/bts567.  [[http://bioinformatics.oxfordjournals.org/cgi/content/abstract/bts567|PDF]]
