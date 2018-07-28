@@ -4,7 +4,6 @@ Program developed by Weizhong Li's lab at UCSD [[http://weizhongli-ab.org]] <BR>
 Contact: [[liwz@sdsc.edu]].
 
 == Introduction ==
-
 Numerous metagenomics projects have produced
 tremendous amounts of sequencing data. Aligning these sequences
 to reference genomes, which is referred to as Fragment Recruitment
@@ -28,7 +27,7 @@ MGAviewer is a web-browser based application. To use it, only a modern web brows
 
 As shown in the following screenshot, the interface is divided into two parts: 1) the plot, 2) selection boxes.
 
-{{ :frv_interface2.png |MGAviewer Interface}}
+[[https://github.com/weizhongli/mgaviewer/blob/master/doc/frv_interface2.png]]
 
 In the plot, double-click, scroll-up to **zoom in**; scroll-down to **zoom out**. You can also click on the control buttons. Drag to **pan** to plot horizontally.
 
