@@ -1,7 +1,7 @@
-Welcome to the mgaviewer wiki [[http://weizhongli-lab.org/mgaviewer]] !
+Welcome to the mgaviewer wiki [http://weizhongli-lab.org/mgaviewer] !
 
-Program developed by Weizhong Li's lab at UCSD [[http://weizhongli-ab.org]] <BR>
-Contact: [[liwz@sdsc.edu]].
+Program developed by Weizhong Li's lab at UCSD [http://weizhongli-ab.org] <BR>
+Contact: [liwz@sdsc.edu].
 
 == Introduction ==
 Numerous metagenomics projects have produced
@@ -20,7 +20,7 @@ modern web browsers and requires no software installation.
 This program is still under active development. New features and new programs will be added in the future.
 
 == Implementation ==
-MGAviewer utilizes [[http://jquery.com jQuery]] as the base JavaScript library, and on top of which a modified and extended jQuery plotting plugin: [[http://code.google.com/p/flot Flot]]. HTML5 Canvas element is responsible for draw the interactive plot. Data files for plotting are in JSON format.
+MGAviewer utilizes [http://jquery.com jQuery] as the base JavaScript library, and on top of which a modified and extended jQuery plotting plugin: [http://code.google.com/p/flot Flot]. HTML5 Canvas element is responsible for draw the interactive plot. Data files for plotting are in JSON format.
 
 == Interface and Operations ==
 MGAviewer is a web-browser based application. To use it, only a modern web browser is required--no additional software or plugin needs to be installed. It has been tested in Mozilla Firefox, Google Chrome, Apple Safari, Opera, and Microsoft Internet Explorer 9. For Internet Explorer 8, which does not support Canvas natively, an additional emulation layer has to be used, so performance is less than desired.
@@ -34,13 +34,13 @@ In the plot, double-click, scroll-up to **zoom in**; scroll-down to **zoom out**
 Hover mouse pointer on an aligned fragment or gene, a small popup will show up with more information.
 
 == Generating MGAviewer Instance from User Data ==
-A script (**createSite.py**) is provided in the downloadable package to generate an instance of MGAviewer from user's own alignment data. Currently it only supports [[http://weizhong-lab.ucsd.edu/frhit FR-HIT]] and [[http://www.ncbi.nlm.nih.gov/blast BLAST]] output. For information on how to run these programs, please check their web sites.
+A script (**createSite.py**) is provided in the downloadable package to generate an instance of MGAviewer from user's own alignment data. Currently it only supports [http://weizhong-lab.ucsd.edu/frhit FR-HIT] and [http://www.ncbi.nlm.nih.gov/blast BLAST] output. For information on how to run these programs, please check their web sites.
 
 We assume alignment result file contains result for one query sample.
 
 This script also requires
-  - [[http://python.org Python]] 2.6 or newer
-  - [[http://biopython.org BioPython]]
+  - [http://python.org Python] 2.6 or newer
+  - [http://biopython.org BioPython]
   - Internet connection (for retrieving reference genome annotations from NCBI)
 
 Once the alignment result file is available and the above software is ready, prepare an index file containing information about the queries in the following format per line:
@@ -67,4 +67,4 @@ Once it is finished, you'll get a directory 'site' containing all necessary file
 The generated instance of MGAviewer can also be hosted on a web server. Because no server-side scripting is required, all files are static so can be hosted at any URL accessible by web users.
 
 == References ==
-# Zhengwei Zhu, Beifang Niu, Jing Chen, Sitao Wu, Shulei Sun and Weizhong Li. MGAviewer: A desktop visualization tool for analysis of metagenomics alignment data. Bioinformatics (2012) doi: 10.1093/bioinformatics/bts567.  [[http://bioinformatics.oxfordjournals.org/cgi/content/abstract/bts567 PDF]]
+# Zhengwei Zhu, Beifang Niu, Jing Chen, Sitao Wu, Shulei Sun and Weizhong Li. MGAviewer: A desktop visualization tool for analysis of metagenomics alignment data. Bioinformatics (2012) doi: 10.1093/bioinformatics/bts567.  [http://bioinformatics.oxfordjournals.org/cgi/content/abstract/bts567 PDF]
